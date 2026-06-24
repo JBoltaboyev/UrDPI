@@ -15,63 +15,65 @@
 
 <body>
 
-<header class="navbar">
-  <!-- LOGO -->
-  <div class="logo">
-    <a href="index.html"><img src="img/logo1.png" alt="Logo"></a>
-  </div>
+  <header class="navbar">
+    <!-- LOGO -->
+    <div class="logo">
+      <a href="index.html"><img src="img/logo1.png" alt="Logo"></a>
+    </div>
 
-  <!-- MENYULAR -->
-  <nav class="nav-menu">
-    <a href="index.html" class="nav-link">Bosh sahifa</a>
+    <!-- MENYULAR -->
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Bosh sahifa</a>
 
-    <div class="dropdown">
-      <button class="dropbtn" onclick="toggleDropdown(event, 'school-drop')">
-        Oliy Maktab <i class="fa-solid fa-chevron-down"></i>
-      </button>
-      <div id="school-drop" class="dropdown-content">
-        <a href="talim.html">Ta'lim</a>
-        <a href="students.html">Talabalar</a>
-        <a href="https://www.urspi.uz/uz.html" class="nav-link">Institut</a>
-        <a href="#">Rahbariyat</a>
-        <a href="#">Fakultetlar</a>
-        <a href="#">Bo‘limlar</a>
+      <div class="dropdown">
+        <button class="dropbtn" onclick="toggleDropdown(event, 'school-drop')">
+          Oliy Maktab <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="school-drop" class="dropdown-content">
+          <a href="talim.html">Ta'lim</a>
+          <a href="students.html">Talabalar</a>
+          <a href="https://www.urspi.uz/uz.html" class="nav-link">Institut</a>
+          <a href="#">Rahbariyat</a>
+          <a href="#">Fakultetlar</a>
+          <a href="#">Bo‘limlar</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <button class="dropbtn" onclick="toggleDropdown(event, 'activity-drop')">
+          Faoliyat <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="activity-drop" class="dropdown-content">
+          <a href="#" data-i18n="nav_international">O‘quv Faoliyat</a>
+          <a href="#" data-i18n="nav_international">Ilmiy faoliyat</a>
+          <a href="#" data-i18n="nav_international">Yoshlar faoliyati</a>
+          <a href="xalqaro.html" data-i18n="nav_international">Xalqaro faoliyat</a>
+          <a href="#" data-i18n="nav_conference">Konferensiya</a>
+          <a href="https://hr.urspi.uz" data-i18n="nav_vacancy">Vakansiya</a>
+        </div>
+      </div>
+      <a href="aloqa.html" class="nav-link" data-i18n="nav_contact">Aloqa</a>
+    </nav>
+
+    <!-- O'NG TARAFTAGI TUGMA VA TIL -->
+    <div class="nav-right">
+      <a href="index.html"><button class="nav-btn">Boshlash</button></a>
+
+      <div class="lang-wrapper">
+        <i class="fa-solid fa-globe"></i>
+        <select class="lang-select">
+          <option value="uz">UZ</option>
+          <option value="en">EN</option>
+          <option value="ru">RU</option>
+        </select>
       </div>
     </div>
-
-    <div class="dropdown">
-      <button class="dropbtn" onclick="toggleDropdown(event, 'activity-drop')">
-        Faoliyat <i class="fa-solid fa-chevron-down"></i>
-      </button>
-      <div id="activity-drop" class="dropdown-content">
-        <a href="xalqaro.html" data-i18n="nav_international">O‘quv Faoliyat</a>
-        <a href="xalqaro.html" data-i18n="nav_international">Ilmiy faoliyat</a>
-        <a href="xalqaro.html" data-i18n="nav_international">Yoshlar faoliyati</a>
-        <a href="xalqaro.html" data-i18n="nav_international">Xalqaro faoliyat</a>
-        <a href="konferensiya.html" data-i18n="nav_conference">Konferensiya</a>
-        <a href="https://hr.urspi.uz" data-i18n="nav_vacancy">Vakansiya</a>
-      </div>
-    </div>
-    <a href="aloqa.html" class="nav-link" data-i18n="nav_contact">Aloqa</a>
-  </nav>
-
-  <!-- O'NG TARAFTAGI TUGMA VA TIL -->
-  <div class="nav-right">
-    <a href="index.html"><button class="nav-btn">Boshlash</button></a>
-
-    <div class="lang-wrapper">
-      <i class="fa-solid fa-globe"></i>
-      <select class="lang-select">
-        <option value="uz">UZ</option>
-        <option value="en">EN</option>
-        <option value="ru">RU</option>
-      </select>
-    </div>
-  </div>
-</header>
+  </header>
 
   <div class="test-mode-marquee">
-    <p>Sayt hozirda test rejimida ishlamoqda... &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sayt hozirda test rejimida ishlamoqda... &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sayt hozirda test rejimida ishlamoqda...</p>
+    <p>Sayt hozirda test rejimida ishlamoqda... &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      Sayt hozirda test rejimida ishlamoqda... &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      Sayt hozirda test rejimida ishlamoqda...</p>
   </div>
 
 
@@ -228,7 +230,7 @@
             <img src="img/02.jpg" alt="News 2">
           </div>
           <div class="news-content">
-            <h3>Google AI Search</h3>
+            <h3>Xitoy bilan hamkorlik memorandumi</h3>
             <p>Google yangi AI qidiruv tizimini taqdim etdi...</p>
           </div>
         </div>
@@ -255,9 +257,9 @@
           </div>
         </div>
 
-        </div>
-          </div>
-        </section>
+      </div>
+    </div>
+  </section>
   <!-- ACCESSIBILITY BUTTON & PANEL -->
   <div class="a11y-container">
     <button class="a11y-toggle-btn" aria-label="Maxsus imkoniyatlar" id="a11yToggleBtn">
@@ -324,7 +326,7 @@
   </div>
 
 
-  
+
 
   <!-- FOOTER -->
   <footer>

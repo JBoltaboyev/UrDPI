@@ -1,153 +1,66 @@
-// ===== TARJIMA TIZIMI (i18n) =====
-const translations = {
-  uz: {
-    logo_title: "Urganch Davlat Pedagogika Instituti",
-    logo_subtitle: "Aniq fanlar oliy maktabi",
-    nav_home: "Bosh sahifa",
-    nav_school: "Oliy Maktab",
-    nav_docs: "Hujjatlar",
-    nav_students: "Talabalar",
-    nav_institute: "Institut",
-    nav_leadership: "Rahbariyat",
-    nav_faculties: "Fakultetlar",
-    nav_departments: "Bo'limlar",
-    nav_activity: "Faoliyat",
-    nav_international: "Xalqaro faoliyat",
-    nav_conference: "Konferensiya",
-    nav_vacancy: "Vakansiya",
-    nav_contact: "Aloqa",
-    settings_title: "Sozlamalar",
-    settings_darkmode: "Tungi rejim",
-    settings_lang: "Tilni tanlang",
-    settings_font: "Shrift",
-    hero_title: "Urganch Davlat Pedagogika Instituti",
-    hero_subtitle: "Aniq Fanlar Oliy Maktabi",
-    hero_desc: "Zamonaviy AI va Axborot Texnologiyalari bo'yicha dunyo standartidagi ta'lim platformasi.",
-    hero_teacher: "O'qituvchi",
-    hero_student: "Talaba",
-    courses_title: "Dars mashg'ulotlari",
-    course_ai: "Sun'iy intellekt",
-    course_it: "Axborot texnologiyalari",
-    course_youth: "Rahbar va yoshlar",
-    video_title: "Online video darslar",
-    video_caption: "Online darslar",
-    video_info_title: "Urganch davlat pedagogika instituti",
-    video_info_desc: "Urganch davlat pedagogika instituti online darslaridan lavha",
-    video_more: "Batafsil Ma'lumot",
-    features_title: "Bizning Yo'nalishlar",
-    news_title: "So'nggi Yangiliklari",
-    chat_title: "Aloqa markazi",
-    footer_title: "UrDPI Aniq Fanlar Oliy Maktabi"
-  },
-  en: {
-    logo_title: "Urgench State Pedagogical Institute",
-    logo_subtitle: "School of Exact Sciences",
-    nav_home: "Home",
-    nav_school: "Higher School",
-    nav_docs: "Documents",
-    nav_students: "Students",
-    nav_institute: "Institute",
-    nav_leadership: "Leadership",
-    nav_faculties: "Faculties",
-    nav_departments: "Departments",
-    nav_activity: "Activities",
-    nav_international: "International Activities",
-    nav_conference: "Conference",
-    nav_vacancy: "Vacancies",
-    nav_contact: "Contact",
-    settings_title: "Settings",
-    settings_darkmode: "Dark mode",
-    settings_lang: "Select language",
-    settings_font: "Font",
-    hero_title: "Urgench State Pedagogical Institute",
-    hero_subtitle: "School of Exact Sciences",
-    hero_desc: "A world-class educational platform for modern AI and Information Technologies.",
-    hero_teacher: "Teacher",
-    hero_student: "Student",
-    courses_title: "Courses",
-    course_ai: "Artificial Intelligence",
-    course_it: "Information Technology",
-    course_youth: "Leaders & Youth",
-    video_title: "Online Video Lessons",
-    video_caption: "Online lessons",
-    video_info_title: "Urgench State Pedagogical Institute",
-    video_info_desc: "A glimpse from the online lessons of Urgench State Pedagogical Institute",
-    video_more: "More Info",
-    features_title: "Our Directions",
-    news_title: "Latest News",
-    chat_title: "Contact Center",
-    footer_title: "UrDPI School of Exact Sciences"
-  },
-  ru: {
-    logo_title: "Ургенчский государственный педагогический институт",
-    logo_subtitle: "Высшая школа точных наук",
-    nav_home: "Главная",
-    nav_school: "Высшая школа",
-    nav_docs: "Документы",
-    nav_students: "Студенты",
-    nav_institute: "Институт",
-    nav_leadership: "Руководство",
-    nav_faculties: "Факультеты",
-    nav_departments: "Отделы",
-    nav_activity: "Деятельность",
-    nav_international: "Международная деятельность",
-    nav_conference: "Конференция",
-    nav_vacancy: "Вакансии",
-    nav_contact: "Контакты",
-    settings_title: "Настройки",
-    settings_darkmode: "Ночной режим",
-    settings_lang: "Выберите язык",
-    settings_font: "Шрифт",
-    hero_title: "Ургенчский государственный педагогический институт",
-    hero_subtitle: "Высшая школа точных наук",
-    hero_desc: "Образовательная платформа мирового стандарта в области современных ИИ и информационных технологий.",
-    hero_teacher: "Преподаватель",
-    hero_student: "Студент",
-    courses_title: "Учебные занятия",
-    course_ai: "Искусственный интеллект",
-    course_it: "Информационные технологии",
-    course_youth: "Руководство и молодёжь",
-    video_title: "Онлайн видео уроки",
-    video_caption: "Онлайн уроки",
-    video_info_title: "Ургенчский государственный педагогический институт",
-    video_info_desc: "Фрагмент онлайн-занятий Ургенчского государственного педагогического института",
-    video_more: "Подробнее",
-    features_title: "Наши направления",
-    news_title: "Последние новости",
-    chat_title: "Контактный центр",
-    footer_title: "UrDPI Высшая школа точных наук"
-  }
+// ===== YANGI TARJIMA TIZIMI (Google Translate) =====
+
+// 1. Google Translate kutubxonasini va yashirin div ni sahifaga qo'shish
+const googleTranslateDiv = document.createElement('div');
+googleTranslateDiv.id = 'google_translate_element';
+googleTranslateDiv.style.display = 'none';
+document.body.appendChild(googleTranslateDiv);
+
+window.googleTranslateElementInit = function() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'uz', 
+    includedLanguages: 'en,ru,uz',
+    autoDisplay: false
+  }, 'google_translate_element');
 };
 
-function switchLang(lang) {
-  const dict = translations[lang];
-  if (!dict) return;
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const key = el.getAttribute('data-i18n');
-    if (dict[key]) {
-      el.textContent = dict[key];
-    }
-  });
-  document.documentElement.lang = lang;
-  localStorage.setItem('siteLang', lang);
-  // Aktiv til belgisi
-  document.querySelectorAll('.lang-link').forEach(link => {
-    link.style.opacity = link.dataset.lang === lang ? '1' : '0.5';
-  });
+const gtScript = document.createElement('script');
+gtScript.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+document.body.appendChild(gtScript);
+
+// 2. Google iframe va yuqoridagi bannerni yashirish uchun CSS qo'shish
+const style = document.createElement('style');
+style.innerHTML = `
+  body { top: 0 !important; }
+  .skiptranslate { display: none !important; }
+  .goog-te-banner-frame { display: none !important; }
+  #goog-gt-tt { display: none !important; }
+  .goog-text-highlight { background-color: transparent !important; box-shadow: none !important; }
+`;
+document.head.appendChild(style);
+
+// 3. Til tugmalari (bayroqlar) uchun hodisalarni ulash
+function triggerGoogleTranslate(lang) {
+  const select = document.querySelector('.goog-te-combo');
+  if (select) {
+    select.value = lang;
+    select.dispatchEvent(new Event('change'));
+    localStorage.setItem('siteLang', lang);
+    
+    // UI ni yangilash
+    document.querySelectorAll('.lang-link').forEach(l => {
+      l.style.opacity = l.dataset.lang === lang ? '1' : '0.5';
+    });
+  } else {
+    // Agar Google Translate hali yuklanmagan bo'lsa, biroz kutib qayta urinamiz
+    setTimeout(() => triggerGoogleTranslate(lang), 500);
+  }
 }
 
-// Til tugmalarini ulash
 document.querySelectorAll('.lang-link').forEach(link => {
   link.addEventListener('click', (e) => {
     e.preventDefault();
-    switchLang(link.dataset.lang);
+    triggerGoogleTranslate(link.dataset.lang);
   });
 });
 
-// Saqlangan tilni yuklash
+// 4. Saqlangan tilni yuklash
 const savedLang = localStorage.getItem('siteLang');
 if (savedLang && savedLang !== 'uz') {
-  switchLang(savedLang);
+  setTimeout(() => triggerGoogleTranslate(savedLang), 1000);
+} else {
+  document.querySelectorAll('.lang-link[data-lang="uz"]').forEach(l => l.style.opacity = '1');
+  document.querySelectorAll('.lang-link:not([data-lang="uz"])').forEach(l => l.style.opacity = '0.5');
 }
 
 // SCROLL ANIMATION
